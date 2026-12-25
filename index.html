@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buat Ais</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--malam:#1f2147;--kertas:#fffafc;--tinta:#2d2a45;--merah:#e5446d;--pink:#ffc2d1}
+*{box-sizing:border-box;margin:0}
+body{background:var(--malam);color:var(--tinta);font-family:Nunito,sans-serif;line-height:1.75;min-height:100vh}
+h1,h2{font-family:Caveat,cursive;line-height:1.2}
+button{font:700 1rem Nunito,sans-serif;border:0;border-radius:99px;padding:12px 32px;cursor:pointer;background:var(--merah);color:#fff}
+#opening{position:fixed;inset:0;background:var(--malam);color:var(--pink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;padding:24px;z-index:5;transition:opacity .8s,visibility .8s}
+#opening.hilang{opacity:0;visibility:hidden}
+#amplop{font-size:5rem;animation:denyut 1.4s infinite}
+@keyframes denyut{50%{transform:scale(1.12)}}
+#opening h1{font-size:2.8rem}
+main{max-width:620px;margin:24px auto;background:var(--kertas);border-radius:12px;padding:28px 22px;width:calc(100% - 24px)}
+#foto{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border:8px solid #fff;box-shadow:0 6px 24px #0003;background:var(--pink);cursor:pointer;transform:rotate(-2deg)}
+.kecil{text-align:center;font-size:.85rem;opacity:.7;margin-top:10px}
+h2{font-size:2.4rem;text-align:center;margin:20px 0}
+#surat p{margin-bottom:16px}
+#pilihan{display:flex;gap:20px;justify-content:center;margin:32px 0 16px;min-height:52px}
+#no{background:#77748f;transition:left .15s,top .15s}
+#lagu{position:fixed;right:12px;bottom:12px;background:var(--pink);color:var(--tinta);padding:8px 16px;z-index:4}
+#hasil{display:none;position:fixed;inset:0;background:var(--pink);align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:24px;z-index:3}
+#fotoYes{width:min(70vw,300px);max-height:50vh;aspect-ratio:4/5;object-fit:cover;border:8px solid #fff;border-radius:6px;box-shadow:0 6px 24px #0003;margin:12px 0}
+#hati{font-size:4rem;animation:denyut .8s infinite}
+#hasil h2{font-size:3rem}
+.terbang{position:fixed;bottom:-50px;pointer-events:none;animation:naik linear forwards;z-index:6}
+@keyframes naik{to{transform:translateY(-115vh) rotate(40deg)}}
+</style>
+</head>
+<body>
+
+<div id="opening">
+  <div id="amplop">💌</div>
+  <h1>Ada surat buat Ais</h1>
+  <p>Nyalain suaranya dulu ya.</p>
+  <button id="buka">Buka suratnya</button>
+</div>
+
+<main>
+  <img id="foto"  src="foto1.jpg" alt="Foto Ais".">
+  <p class="kecil" id="ketFoto">Tap fotonya buat ganti</p>
+  <h2>Buat Ais</h2>
+  <div id="surat">
+<p>Ais, sebenernya ada sesuatu yang udah cukup lama pengen gua sampein ke lu, tapi selama ini gua masih bingung harus mulai dari mana dan gimana cara ngomongnya. Setelah sekian lama gua pendem, akhirnya gua memutuskan buat ngomong sekarang. Daripada gua simpan terus sampai lumutan, kayaknya lebih baik gua jujur aja.</p>
+<p>Jujur, gua punya rasa sama lu, Ais. Gua juga nggak tahu sejak kapan tepatnya perasaan ini mulai muncul, tapi semakin gua kenal lu, semakin gua sadar kalau ada sesuatu dari diri lu yang bikin gua tertarik. Entah itu cara lu ngobrol, cara lu bersikap, atau hal-hal sederhana yang mungkin menurut lu biasa aja. Aneh memang, banyak orang di dunia ini, tapi kenapa pikiran gua malah sering mampir ke lu.</p>
+<p>Gua nggak mau bilang kalau gua adalah orang yang paling baik atau paling sempurna buat lu, karena gua sendiri masih punya banyak kekurangan. Bahkan kadang gua juga bingung sama diri gua sendiri. Tapi satu hal yang bisa gua pastiin, apa yang gua rasain sekarang bukan sekadar rasa penasaran atau perasaan sesaat. Gua beneran tertarik sama lu dan pengen mengenal lu lebih jauh.</p>
+<p>Mungkin selama ini lu nggak pernah sadar kalau ada seseorang yang diam-diam seneng setiap kali punya kesempatan buat ngobrol sama lu. Bahkan hal sesederhana dapat balasan chat dari lu aja terkadang udah cukup bikin hari gua lebih menyenangkan. Iya, separah itu ternyata pengaruh notifikasi dari satu orang.</p>
+<p>Ais, gua nggak mau lu merasa terbebani setelah membaca semua ini. Gua nggak bermaksud menuntut lu buat punya perasaan yang sama, karena gua paham kalau setiap orang punya perasaan dan waktunya masing-masing. Gua cuma pengen lu tahu apa yang sebenarnya gua rasain.</p>
+<p>Kalau ternyata lu juga punya perasaan yang sama, gua bakal seneng banget kalau kita bisa mencoba mengenal satu sama lain lebih dekat dan membangun sesuatu yang baik secara perlahan. Gua nggak mau terburu-buru, karena gua tahu sesuatu yang baik memang butuh proses. Lagian, gua juga nggak sedang ikut lomba lari buat buru-buru sampai ke tujuan.</p>
+<p>Tapi kalau ternyata perasaan lu berbeda, gua tetap menghargai kejujuran dan keputusan lu. Walaupun mungkin gua harus sedikit berdamai dengan kenyataan bahwa ternyata keberanian gua kali ini belum tentu menghasilkan jawaban yang gua harapkan. Namanya juga usaha, hasilnya biar semesta yang menentukan.</p>
+<p>Intinya, Ais, gua suka sama lu. Sesimpel itu sebenarnya, cuma entah kenapa menjelaskannya butuh sepanjang skripsi. Gua memberanikan diri buat mengatakan ini karena gua nggak mau terus-terusan menyimpan sesuatu yang seharusnya bisa gua ungkapkan.</p>
+<p>Jadi, setelah membaca semua ini, gua cuma berharap lu bisa memberikan jawaban yang jujur dari hati lu. Nggak perlu buru-buru, gua tunggu. Tapi jangan sampai gua keburu pensiun dari dunia percintaan juga.</p>
+<p>Terima kasih udah meluangkan waktu buat membaca pesan sepanjang ini, Ais. Semoga setelah ini ada cerita baik yang bisa kita mulai bersama. ❤️</p>
+  </div>
+  <div id="pilihan">
+    <button id="yes">Yes</button>
+    <button id="no">No</button>
+  </div>
+</main>
+
+<button id="lagu">🎵 Ganti lagu</button>
+<audio id="audio" loop></audio>
+
+<div id="hasil">
+  <div id="hati">❤️</div>
+  <img id="fotoYes" alt="Foto Ais">
+  <h2>makasi udah milih yesss😁</h2>
+</div>
+
+<script>
+// ===== GANTI FOTO & LAGU DI SINI =====
+// Taruh file-nya satu folder sama index.html, nama harus persis
+const FOTO = ["foto1.jpg", "foto2.jpg", "foto3.jpg", " foto4.jpg", "foto5.jpg", " foto6.jpg", "foto7.jpg",];
+const LAGU = ["lagu1.mp3", "lagu2.mp3"];
+const FOTO_YES = "foto1.jpg"; // foto yang muncul pas milih yes
+// =====================================
+
+const $ = id => document.getElementById(id);
+let f = 0, l = 0;
+
+$("foto").src = FOTO[0];
+if (FOTO.length < 2) $("ketFoto").hidden = true;
+$("foto").onclick = () => { f = (f + 1) % FOTO.length; $("foto").src = FOTO[f]; };
+
+function putar() {
+  $("audio").src = LAGU[l];
+  $("audio").play().catch(() => {});
+}
+$("buka").onclick = () => { $("opening").classList.add("hilang"); putar(); };
+$("lagu").onclick = () => { l = (l + 1) % LAGU.length; putar(); };
+if (LAGU.length < 2) $("lagu").hidden = true;
+
+const no = $("no");
+function kabur(e) {
+  e.preventDefault();
+  if (no.parentNode !== document.body) document.body.appendChild(no);
+  no.style.position = "fixed";
+  no.style.zIndex = 2;
+  no.style.left = 10 + Math.random() * (innerWidth - no.offsetWidth - 20) + "px";
+  no.style.top = 10 + Math.random() * (innerHeight - no.offsetHeight - 80) + "px";
+}
+["pointerenter", "pointerdown", "click", "focus"].forEach(ev => no.addEventListener(ev, kabur));
+
+$("yes").onclick = () => {
+  no.remove();
+  $("fotoYes").src = FOTO_YES;
+  $("hasil").style.display = "flex";
+  setInterval(() => {
+    const h = document.createElement("span");
+    h.className = "terbang";
+    h.textContent = ["❤️", "💖", "💕"][Math.floor(Math.random() * 3)];
+    h.style.left = Math.random() * 95 + "vw";
+    h.style.fontSize = 18 + Math.random() * 30 + "px";
+    h.style.animationDuration = 3 + Math.random() * 3 + "s";
+    document.body.appendChild(h);
+    setTimeout(() => h.remove(), 6000);
+  }, 180);
+};
+</script>
+</body>
+</html>
